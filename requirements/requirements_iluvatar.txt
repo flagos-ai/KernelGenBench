@@ -17,7 +17,7 @@
 
 # Core
 anthropic>=0.71.0
-openai>=2.21.0
+openai>=3.76.1
 PyYAML>=6.0.3
 rich>=14.3.2
 tqdm>=4.67.3
