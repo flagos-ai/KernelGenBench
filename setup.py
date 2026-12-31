@@ -25,7 +25,7 @@ setup(
     install_requires=[
         "anthropic>=0.71.0",
         "openai>=2.24.0",
-        "vllm==0.13.0",
+        "vllm==0.31.0",
         "fastapi",
         "uvicorn",
         "PyYAML",
