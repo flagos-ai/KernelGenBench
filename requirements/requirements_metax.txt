@@ -23,7 +23,7 @@ rich>=14.2.0
 tqdm>=4.67.1
 
 # Verification framework
-fastapi>=0.122.0
+fastapi>=0.162.5
 uvicorn>=0.40.0
 scipy
 ijson>=3.4.0
